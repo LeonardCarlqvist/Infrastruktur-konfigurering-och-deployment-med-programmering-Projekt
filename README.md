@@ -33,7 +33,7 @@ Jag skrev verify-services.ps1. Skriptet gör följande:
 
 
 ## Git
-Jag har utfört commits lite tight då jag jobbat splittrat med projektet och haft extremt mycket att göra så var redan vissa saker färdiga innan jag gjorde commits. Just nu 6 commits bör bli 7.
+Jag har utfört commits lite tight då jag jobbat splittrat med projektet och haft extremt mycket att göra så var redan vissa saker färdiga innan jag gjorde commits.
 
 ## Resultat
 
@@ -42,3 +42,7 @@ Nu när jag kör skriptet så fungerar det som det ska jag får de meddelanden s
 
 ### Egen reflektion
 Den stora känslan jag fick var förvåning över att det inte krävdes mycket kod alls för att skapa ett skript som gör något riktigt.
+
+### Git-Repo
+
+>https://github.com/LeonardCarlqvist/Infrastruktur-konfigurering-och-deployment-med-programmering-Projekt
